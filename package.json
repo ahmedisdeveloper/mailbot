@@ -1,0 +1,14 @@
+{
+  "name": "discord-mail-bot",
+  "version": "1.0.0",
+  "description": "Discord Mail/ModMail bot with support system",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "author": "KingReaper - Gaming",
+  "license": "MIT",
+  "dependencies": {
+    "discord.js": "^14.21.0"
+  }
+}
